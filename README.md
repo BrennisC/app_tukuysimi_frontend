@@ -1,3 +1,29 @@
+# Install Prerequisites
+
+1. Install Node.js
+
+   - Download Node.js from [official website](https://nodejs.org/)
+   - Choose LTS version (recommended)
+   - Follow installation wizard
+   - Verify installation:
+     ```bash
+     node --version
+     npm --version
+     ```
+
+2. Install pnpm
+
+   ```bash
+   npm install -g pnpm
+   ```
+
+3. Verify pnpm installation
+   ```bash
+   pnpm --version
+   ```
+
+Note: Make sure you have Node.js version 16 or higher installed before proceeding.
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
@@ -7,13 +33,13 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 1. Install dependencies
 
    ```bash
-   npm install
+   pnpm install
    ```
 
 2. Start the app
 
    ```bash
-   npx expo start
+   pnpm run web
    ```
 
 In the output, you'll find options to open the app in a
@@ -24,16 +50,6 @@ In the output, you'll find options to open the app in a
 - [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
 ## Learn more
 
